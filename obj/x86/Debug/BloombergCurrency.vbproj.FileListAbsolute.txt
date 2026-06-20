@@ -1,0 +1,11 @@
+D:\VS2010\BloombergCurrency\BloombergCurrency\bin\Debug\BloombergCurrency.exe
+D:\VS2010\BloombergCurrency\BloombergCurrency\bin\Debug\BloombergCurrency.pdb
+D:\VS2010\BloombergCurrency\BloombergCurrency\bin\Debug\BloombergCurrency.xml
+D:\VS2010\BloombergCurrency\BloombergCurrency\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\VS2010\BloombergCurrency\BloombergCurrency\obj\x86\Debug\BloombergCurrency.Form1.resources
+D:\VS2010\BloombergCurrency\BloombergCurrency\obj\x86\Debug\BloombergCurrency.Resources.resources
+D:\VS2010\BloombergCurrency\BloombergCurrency\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\VS2010\BloombergCurrency\BloombergCurrency\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\VS2010\BloombergCurrency\BloombergCurrency\obj\x86\Debug\BloombergCurrency.exe
+D:\VS2010\BloombergCurrency\BloombergCurrency\obj\x86\Debug\BloombergCurrency.xml
+D:\VS2010\BloombergCurrency\BloombergCurrency\obj\x86\Debug\BloombergCurrency.pdb
